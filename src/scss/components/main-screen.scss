@@ -7,6 +7,7 @@
 	background-color: $background;
 
 	&__container {
+		position: relative;
 		margin-top: 260px;
 		padding: 32px 10% 0 10%;
 		display: flex;
@@ -17,11 +18,16 @@
 	}
 
 	&__btn {
+		height: 20px;
 		color: $primary;
 		background-color: transparent;
 		border: none;
 		cursor: pointer;
 		user-select: none;
+
+		&:hover {
+			background-color: $secondary;
+		}
 	}
 
 	&__text {
@@ -74,7 +80,6 @@
 		align-items: center;
 		width: 100%;
 		height: 100%;
-		height: inherit;
 		-webkit-backdrop-filter: blur(15px);
 		backdrop-filter: blur(3px);
 		background-color: rgba(0, 0, 0, 0);

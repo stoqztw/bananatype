@@ -1,0 +1,12 @@
+@use "../base/variables.scss" as *;
+@use "../base/mixins.scss" as *;
+
+.button {
+	&:hover,
+	&:focus,
+	&:active {
+		background-color: $secondary;
+		outline: none;
+		border: none;
+	}
+}

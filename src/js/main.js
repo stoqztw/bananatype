@@ -14,7 +14,7 @@ window.addEventListener("DOMContentLoaded", () => {
 		// FOR TEST WITHOUT ERRORS
 		// const text = new TypingEngine(listOfText[0], false);
 		const text = new TypingEngine(
-			`adhfj hdjfh ajshdf hasjkdh fjahsd jfhjasdh fhas jdhfjh asjkdhf jhasjdh jahsd fasdh asl hlah h lhalh flah sdhh`,
+			` hash has hjahs hajsh jas jhajsh jdhash jahj hajsh jhasjdh jkash jkhajsh jkash jajsh jhaj hajsh jhasj hjash jahs jhajs hjah jhasj hajsh jasj hajh jhasj hajhs jhd`,
 			true,
 		);
 		const typingRender = new TypingRender(

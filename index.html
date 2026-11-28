@@ -39,15 +39,17 @@
 				</a>
 
 				<div class="header__buttons-container">
-					<button class="header__btn" data-regenerate>
+					<button class="header__btn button" data-regenerate>
 						<!-- <i class="icon-keyboard"></i> -->
 						[regenerate]
 					</button>
-					<button class="header__btn" data-stats>
+					<p style="user-select: none">//</p>
+					<button class="header__btn button" data-stats>
 						<!-- <i class="icon-info"></i> -->
 						[stats]
 					</button>
-					<button class="header__btn" data-settings>
+					<p style="user-select: none">//</p>
+					<button class="header__btn button" data-settings>
 						<!-- <i class="icon-cog"></i> -->
 						[settings]
 					</button>
@@ -55,16 +57,16 @@
 			</header>
 			<div class="main-screen__top-bar"></div>
 			<div class="main-screen__container">
-				<button class="main-screen__btn" data-langselect>
-					English
+				<div class="main-screen__pause">
+					<p>
+						<i class="icon-cursor"></i>Click here or press any key
+						to focus
+					</p>
+				</div>
+				<button class="main-screen__btn button" data-langselect>
+					[English]
 				</button>
 				<div class="main-screen__text-container">
-					<div class="main-screen__pause">
-						<p>
-							<i class="icon-cursor"></i>Click here or press any
-							key to focus
-						</p>
-					</div>
 					<textarea
 						name="words-input"
 						id="words-input"
