@@ -1,14 +1,15 @@
 export class TypingRender {
-  constructor(characterList, container) {
-    this.characterList = characterList;
-    this.container = document.querySelector(container);
-  }
+	constructor(characterList, container) {
+		this.characterList = characterList;
+		this.container = document.querySelector(container);
+	}
 
-  render() {
-    this.container.innerHTML = "";
+	render() {
+		this.container.innerHTML = "";
 
-    this.characterList.forEach((character) => {
-      this.container.innerHTML += `<span>${character}</span>`;
-    });
-  }
+		// TODO: переделать на map чтобы хранить элемент и ссылку html на него
+		this.characterList.forEach((character) => {
+			this.container.innerHTML += `<span>${character}</span>`;
+		});
+	}
 }

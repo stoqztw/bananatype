@@ -22,31 +22,19 @@ window.addEventListener("DOMContentLoaded", () => {
 			"[data-text]",
 		);
 		const pauseScreen = document.querySelector(".main-screen__pause");
-		console.log(pauseScreen);
 
 		typingRender.render();
 
 		window.addEventListener("keydown", (e) => {
-			// for take key use e.key
 			const key = e.key;
-
-			console.log(key);
 
 			if (text.checkCharacter(key)) {
 				console.log(1);
 			}
 		});
 
-		// setInterval(() => {
-		// 	if (!isActive("textarea")) {
-		// 		pauseScreen.classList.add("show-flex");
-		// 	} else {
-		// 		pauseScreen.classList.remove("show-flex");
-		// 	}
-		// }, 1000);
-		//
 		window.addEventListener("click", (e) => {
-			if (!isActive("textarea")) {
+			if (!isActive("[data-words-input")) {
 				show(pauseScreen, "show-flex");
 			} else {
 				hide(pauseScreen, "show-flex");
