@@ -56,11 +56,11 @@
 		height: 100%;
 		color: transparent;
 		font-size: 35px;
-		background-color: $transperent-light-color;
-		// border: none;
-		// outline: none;
+		background-color: transparent;
+		border: none;
+		outline: none;
 		z-index: 1000;
-		// user-select: none;
+		user-select: none;
 		resize: none;
 
 		&:focus {

@@ -39,12 +39,19 @@ window.addEventListener("DOMContentLoaded", () => {
 		["blur", "focus"].forEach((event) => {
 			wordsInput.addEventListener(event, (e) => {
 				if (event === "blur") {
-					console.log("blur now");
+					show(pauseScreen, "show-flex");
 				}
+
 				if (event === "focus") {
-					console.log("focus now");
+					hide(pauseScreen, "show-flex");
 				}
 			});
+		});
+
+		window.addEventListener("keydown", (e) => {
+			if (!isActive("[data-words-input]")) {
+				wordsInput.focus();
+			}
 		});
 	} catch (appError) {
 		const notification = new Notification();
