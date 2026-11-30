@@ -7,7 +7,6 @@ export class TypingRender {
 	render() {
 		this.container.innerHTML = "";
 
-		// TODO: переделать на map чтобы хранить элемент и ссылку html на него
 		this.characterList.forEach((character) => {
 			this.container.innerHTML += `<span>${character}</span>`;
 		});

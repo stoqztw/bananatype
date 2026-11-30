@@ -22,9 +22,12 @@ window.addEventListener("DOMContentLoaded", () => {
 			"[data-text]",
 		);
 		const pauseScreen = document.querySelector(".main-screen__pause");
+		const wordsInput = document.querySelector("[data-words-input]");
 
+		// render text
 		typingRender.render();
 
+		// for character check
 		window.addEventListener("keydown", (e) => {
 			const key = e.key;
 
@@ -33,12 +36,15 @@ window.addEventListener("DOMContentLoaded", () => {
 			}
 		});
 
-		window.addEventListener("click", (e) => {
-			if (!isActive("[data-words-input")) {
-				show(pauseScreen, "show-flex");
-			} else {
-				hide(pauseScreen, "show-flex");
-			}
+		["blur", "focus"].forEach((event) => {
+			wordsInput.addEventListener(event, (e) => {
+				if (event === "blur") {
+					console.log("blur now");
+				}
+				if (event === "focus") {
+					console.log("focus now");
+				}
+			});
 		});
 	} catch (appError) {
 		const notification = new Notification();
