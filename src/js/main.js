@@ -13,10 +13,7 @@ window.addEventListener("DOMContentLoaded", () => {
 	try {
 		// FOR TEST WITHOUT ERRORS
 		// const text = new TypingEngine(listOfText[0], false);
-		const text = new TypingEngine(
-			` hash has hjahs hajsh jas jhajsh jdhash jahj hajsh jhasjdh jkash jkhajsh jkash jajsh jhaj hajsh jhasj hjash jahs jhajs hjah jhasj hajsh jasj hajh jhasj hajhs jhd`,
-			true,
-		);
+		const text = new TypingEngine(1, true);
 		const typingRender = new TypingRender(
 			text.getCharactersList(),
 			"[data-text]",
@@ -48,11 +45,11 @@ window.addEventListener("DOMContentLoaded", () => {
 			});
 		});
 
-		window.addEventListener("keydown", (e) => {
-			if (!isActive("[data-words-input]")) {
-				wordsInput.focus();
-			}
-		});
+		// window.addEventListener("keydown", (e) => {
+		// 	if (!isActive("[data-words-input]")) {
+		// 		wordsInput.focus();
+		// 	}
+		// });
 	} catch (appError) {
 		const notification = new Notification();
 

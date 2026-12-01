@@ -13,8 +13,11 @@ export class Notification {
 		);
 
 		this.notificationElement.innerHTML = `
-			<p>${errorMessage}</p>
-			<button class="notification__close">&#10006;</button>
+			<div class="notification__top">
+				<button class="notification__close">&#10006;</button>
+				<h2 class="notification__title">Error</h2>
+			</div>
+			<p class="notification__message">${errorMessage}</p>
 		`;
 
 		document.body.prepend(this.notificationElement);

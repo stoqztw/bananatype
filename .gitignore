@@ -11,6 +11,7 @@ node_modules
 .env
 dist
 dist-ssr
+design
 *.local
 
 # Editor directories and files
