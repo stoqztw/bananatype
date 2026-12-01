@@ -13,7 +13,7 @@ window.addEventListener("DOMContentLoaded", () => {
 	try {
 		// FOR TEST WITHOUT ERRORS
 		// const text = new TypingEngine(listOfText[0], false);
-		const text = new TypingEngine(1, true);
+		const text = new TypingEngine("test text from manual input", true);
 		const typingRender = new TypingRender(
 			text.getCharactersList(),
 			"[data-text]",
