@@ -11,6 +11,7 @@ export class Notification {
 		this.notificationCloseButton.classList.add(
 			`${this.notificationClassName}__close`,
 		);
+		this.notificationCloseButton.innerText = "&#10006;";
 
 		this.notificationElement.innerHTML = `
 			<div class="notification__top">
