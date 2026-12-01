@@ -50,6 +50,7 @@ window.addEventListener("DOMContentLoaded", () => {
 		// 		wordsInput.focus();
 		// 	}
 		// });
+		//
 	} catch (appError) {
 		const notification = new Notification();
 
