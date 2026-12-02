@@ -1,6 +1,7 @@
 import { AppError } from "../errors/app-error";
 import { isString } from "../utils/is-string";
 import { removeCharacters } from "../utils/remove-characters";
+import { sliceToMaxWords } from "../utils/slice-to-max-words";
 
 export class TypingEngine {
 	constructor(text, usedPunctuationMarks = true, maxWordsSize = 30) {
@@ -17,7 +18,7 @@ export class TypingEngine {
 		this.text = removeCharacters(text, this.usedPunctuationMarks);
 
 		if (this.text.split(" ").length > maxWordsSize) {
-			this.text = this.text.split(" ").slice(0, maxWordsSize).join(" ");
+			this.text = sliceToMaxWords(this.text, maxWordsSize);
 		}
 
 		this.characterList = this.text.split("");
