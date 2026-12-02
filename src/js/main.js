@@ -55,10 +55,17 @@ window.addEventListener("DOMContentLoaded", () => {
 		// });
 
 		// for testing errors
+		let indexForErrorTest = 0;
+
 		window.addEventListener("click", (e) => {
+			if (indexForErrorTest > 3) {
+				return;
+			}
+
 			const nt = new Notification(undefined, notificationContainer);
 
-			nt.show("Hello");
+			nt.show("This's some text about error", 4000);
+			++indexForErrorTest;
 		});
 	} catch (appError) {
 		const notificationContainer = document.querySelector(

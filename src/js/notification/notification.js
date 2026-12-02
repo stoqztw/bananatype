@@ -6,7 +6,11 @@ export class Notification {
 		this.notificationContainer = notificationContainer;
 	}
 
-	show(errorMessage) {
+	show(errorMessage, time = undefined) {
+		if (typeof time === "number") {
+			const timerId = this.#removeByTime(time);
+		}
+
 		this.notificationElement.classList.add(this.notificationClassName);
 		this.notificationCloseButton.classList.add(
 			`${this.notificationClassName}__close`,
@@ -14,6 +18,9 @@ export class Notification {
 		this.notificationCloseButton.innerHTML = "&#10006;";
 
 		this.notificationCloseButton.addEventListener("click", (e) => {
+			if (typeof time === "number") {
+				clearTimeout(timerId);
+			}
 			this.#remove();
 		});
 
@@ -33,5 +40,13 @@ export class Notification {
 
 	#remove() {
 		this.notificationElement.remove();
+	}
+
+	#removeByTime(time) {
+		const timerId = setTimeout(() => {
+			this.#remove();
+		}, time);
+
+		return timerId;
 	}
 }
