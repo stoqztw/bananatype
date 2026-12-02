@@ -3,7 +3,7 @@ import { isString } from "../utils/is-string";
 import { removeCharacters } from "../utils/remove-characters";
 
 export class TypingEngine {
-	constructor(text, usedPunctuationMarks = true) {
+	constructor(text, usedPunctuationMarks = true, maxWordsSize = 30) {
 		if (!isString(text)) {
 			const appError = new AppError(
 				"Failed to load text for test. Check your internet connection and refresh the page.",
@@ -15,6 +15,11 @@ export class TypingEngine {
 
 		this.usedPunctuationMarks = usedPunctuationMarks;
 		this.text = removeCharacters(text, this.usedPunctuationMarks);
+
+		if (this.text.split(" ").length > maxWordsSize) {
+			this.text = this.text.split(" ").slice(0, maxWordsSize).join(" ");
+		}
+
 		this.characterList = this.text.split("");
 		this.index = 0;
 	}
