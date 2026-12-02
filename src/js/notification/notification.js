@@ -14,7 +14,7 @@ export class Notification {
 		this.notificationCloseButton.innerHTML = "&#10006;";
 
 		this.notificationCloseButton.addEventListener("click", (e) => {
-			this.#clear();
+			this.remove();
 		});
 
 		this.notificationElement.innerHTML = `
@@ -31,7 +31,7 @@ export class Notification {
 		this.notificationContainer.append(this.notificationElement);
 	}
 
-	#clear() {
+	remove() {
 		this.notificationElement.remove();
 	}
 }
