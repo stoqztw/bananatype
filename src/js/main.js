@@ -58,7 +58,7 @@ window.addEventListener("DOMContentLoaded", () => {
 		let indexForErrorTest = 0;
 
 		window.addEventListener("click", (e) => {
-			if (indexForErrorTest > 3) {
+			if (indexForErrorTest > 6) {
 				return;
 			}
 
