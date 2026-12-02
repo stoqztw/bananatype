@@ -13,13 +13,16 @@ window.addEventListener("DOMContentLoaded", () => {
 	try {
 		// FOR TEST WITHOUT ERRORS
 		// const text = new TypingEngine(listOfText[0], false);
-		const text = new TypingEngine("test text from manual input", true);
+		const text = new TypingEngine("test", true);
 		const typingRender = new TypingRender(
 			text.getCharactersList(),
 			"[data-text]",
 		);
 		const pauseScreen = document.querySelector(".main-screen__pause");
 		const wordsInput = document.querySelector("[data-words-input]");
+		const notificationContainer = document.querySelector(
+			"[data-notification-container]",
+		);
 
 		// render text
 		typingRender.render();
@@ -50,9 +53,18 @@ window.addEventListener("DOMContentLoaded", () => {
 		// 		wordsInput.focus();
 		// 	}
 		// });
-		//
+
+		// for testing errors
+		window.addEventListener("click", (e) => {
+			const nt = new Notification(undefined, notificationContainer);
+
+			nt.show("Hello");
+		});
 	} catch (appError) {
-		const notification = new Notification();
+		const notificationContainer = document.querySelector(
+			"[data-notification-container]",
+		);
+		const notification = new Notification(undefined, notificationContainer);
 
 		if (appError instanceof AppError) {
 			console.error(appError.getDevMessage());

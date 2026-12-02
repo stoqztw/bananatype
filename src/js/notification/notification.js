@@ -1,8 +1,9 @@
 export class Notification {
-	constructor(notificationClassName = "notification") {
+	constructor(notificationClassName = "notification", notificationContainer) {
 		this.notificationClassName = notificationClassName;
 		this.notificationElement = document.createElement("div");
 		this.notificationCloseButton = document.createElement("button");
+		this.notificationContainer = notificationContainer;
 	}
 
 	show(errorMessage) {
@@ -27,7 +28,7 @@ export class Notification {
 			this.notificationCloseButton,
 		);
 
-		document.body.prepend(this.notificationElement);
+		this.notificationContainer.append(this.notificationElement);
 	}
 
 	clear() {
