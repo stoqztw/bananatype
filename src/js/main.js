@@ -14,7 +14,7 @@ window.addEventListener("DOMContentLoaded", () => {
 		// FOR TEST WITHOUT ERRORS
 		// const text = new TypingEngine(listOfText[0], false);
 		const textInput =
-			"...Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.";
+			"Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.";
 		const text = new TypingEngine(textInput, true);
 		const typingRender = new TypingRender(
 			text.getCharactersList(),
@@ -57,18 +57,18 @@ window.addEventListener("DOMContentLoaded", () => {
 		// });
 
 		// for testing errors
-		let indexForErrorTest = 0;
-
-		window.addEventListener("click", (e) => {
-			if (indexForErrorTest > 6) {
-				return;
-			}
-
-			const nt = new Notification(undefined, notificationContainer);
-
-			nt.show("This's some text about error", 4000);
-			++indexForErrorTest;
-		});
+		// let indexForErrorTest = 0;
+		//
+		// window.addEventListener("click", (e) => {
+		// 	if (indexForErrorTest > 6) {
+		// 		return;
+		// 	}
+		//
+		// 	const nt = new Notification(undefined, notificationContainer);
+		//
+		// 	nt.show("This's some text about error", 4000);
+		// 	++indexForErrorTest;
+		// });
 	} catch (appError) {
 		const notificationContainer = document.querySelector(
 			"[data-notification-container]",

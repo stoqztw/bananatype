@@ -1,3 +1,9 @@
+@use "./variables.scss" as *;
+
 html {
 	font-family: "IBM Plex Mono", sans-serif;
+}
+
+body {
+	background-color: $background;
 }
