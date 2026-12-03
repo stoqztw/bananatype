@@ -15,7 +15,10 @@ export class TypingEngine {
 		}
 
 		this.usedPunctuationMarks = usedPunctuationMarks;
-		this.text = removeCharacters(text, this.usedPunctuationMarks);
+		this.text = removeCharacters(
+			text,
+			this.usedPunctuationMarks,
+		).toLowerCase();
 
 		if (this.text.split(" ").length > maxWordsSize) {
 			this.text = sliceToMaxWords(this.text, maxWordsSize);

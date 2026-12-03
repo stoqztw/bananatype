@@ -69,6 +69,7 @@ window.addEventListener("DOMContentLoaded", () => {
 		// 	nt.show("This's some text about error", 4000);
 		// 	++indexForErrorTest;
 		// });
+		//
 	} catch (appError) {
 		const notificationContainer = document.querySelector(
 			"[data-notification-container]",
