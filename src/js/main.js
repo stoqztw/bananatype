@@ -11,8 +11,6 @@ import { show } from "./utils/show";
 
 window.addEventListener("DOMContentLoaded", () => {
 	try {
-		// FOR TEST WITHOUT ERRORS
-		// const text = new TypingEngine(listOfText[0], false);
 		const textInput =
 			"Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.";
 		const text = new TypingEngine(textInput, true);
@@ -21,7 +19,7 @@ window.addEventListener("DOMContentLoaded", () => {
 			"[data-text]",
 		);
 		const pauseScreen = document.querySelector(".main-screen__pause");
-		const wordsInput = document.querySelector("[data-words-input]");
+		const textarea = document.querySelector("[data-words-input]");
 		const notificationContainer = document.querySelector(
 			"[data-notification-container]",
 		);
@@ -31,6 +29,9 @@ window.addEventListener("DOMContentLoaded", () => {
 
 		// for character check
 		window.addEventListener("keydown", (e) => {
+			if (!isActive("[data-words-input]")) {
+				return;
+			}
 			const key = e.key;
 
 			if (text.checkCharacter(key)) {
@@ -39,7 +40,7 @@ window.addEventListener("DOMContentLoaded", () => {
 		});
 
 		["blur", "focus"].forEach((event) => {
-			wordsInput.addEventListener(event, (e) => {
+			textarea.addEventListener(event, (e) => {
 				if (event === "blur") {
 					show(pauseScreen, "show-flex");
 				}
