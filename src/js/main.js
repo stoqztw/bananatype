@@ -28,14 +28,23 @@ window.addEventListener("DOMContentLoaded", () => {
 		typingRender.render();
 
 		// for character check
-		window.addEventListener("keydown", (e) => {
-			if (!isActive("[data-words-input]")) {
-				return;
-			}
-			const key = e.key;
+		// window.addEventListener("keydown", (e) => {
+		// 	if (!isActive("[data-words-input]")) {
+		// 		return;
+		// 	}
+		// 	const key = e.key;
+		//
+		// 	if (text.isCorrectCharacter(key)) {
+		// 		console.log(key);
+		// 	}
+		// });
 
-			if (text.checkCharacter(key)) {
-				console.log(1);
+		// new method for checking input text with help a text
+		textarea.addEventListener("input", (e) => {
+			const data = e.data;
+
+			if (text.isCorrectCharacter(data)) {
+				alert("is correct");
 			}
 		});
 

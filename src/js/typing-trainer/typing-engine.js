@@ -37,7 +37,7 @@ export class TypingEngine {
 		return wordsList;
 	}
 
-	checkCharacter(character) {
+	isCorrectCharacter(character) {
 		if (!isString(character)) {
 			return;
 		}
