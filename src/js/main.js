@@ -5,6 +5,7 @@ import { Notification } from "./notification/notification";
 // import { listOfText } from "./typing-trainer/list-of-texts";
 import { TypingEngine } from "./typing-trainer/typing-engine";
 import { TypingRender } from "./typing-trainer/typing-render";
+import { typingEngineConfig } from "./configs/typing-engine-config";
 import { hide } from "./utils/hide";
 // import { isActive } from "./utils/is-active";
 import { show } from "./utils/show";
@@ -13,7 +14,7 @@ window.addEventListener("DOMContentLoaded", () => {
 	try {
 		const textInput =
 			"Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.";
-		const text = new TypingEngine(textInput, true);
+		const text = new TypingEngine(textInput, typingEngineConfig);
 		const typingRender = new TypingRender(
 			text.getCharactersList(),
 			"[data-text]",

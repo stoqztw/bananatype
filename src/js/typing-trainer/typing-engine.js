@@ -4,7 +4,7 @@ import { removeCharacters } from "../utils/remove-characters";
 import { sliceToMaxWords } from "../utils/slice-to-max-words";
 
 export class TypingEngine {
-	constructor(text, usedPunctuationMarks = true, maxWordsSize = 30) {
+	constructor(text, { usedPunctuationMarks = true, maxWordsSize = 30 }) {
 		if (!isString(text)) {
 			const appError = new AppError(
 				"Failed to load text for test. Check your internet connection and refresh the page.",

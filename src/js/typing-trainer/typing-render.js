@@ -1,5 +1,5 @@
 export class TypingRender {
-	constructor(characterList, container) {
+	constructor(characterList, container, { transparentSpace = true }) {
 		this.characterList = characterList;
 		this.container = document.querySelector(container);
 		this.characterElementsList = [];
