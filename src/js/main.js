@@ -9,15 +9,20 @@ import { typingEngineConfig } from "./configs/typing-engine-config";
 import { hide } from "./utils/hide";
 // import { isActive } from "./utils/is-active";
 import { show } from "./utils/show";
+import { typingRenderConfig } from "./configs/typing-render-config";
 
 window.addEventListener("DOMContentLoaded", () => {
 	try {
 		const textInput =
 			"Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.Clear morning light warms quiet city streets as early commuters catch first trains. Fresh coffee scents drift from corner cafes while neighbors wave across calm sidewalks before another busy day ends.";
+		// const textInput =
+		// 	"dgfagdjkfhajksdhfjkhajdhfjhajhfjahjdhfjahdkjfhjkahdjfhajkdhfjkhsdjhfjahdkjfhjkasdhfjhajdshfjkhasdjfhjahdsfjhajhdfjhajdhfjkahjsfhjahsjfkhajkdshfjhaksjdhfkahjkdfhjkahdjkfhakjhdfjkahsdjfh";
 		const text = new TypingEngine(textInput, typingEngineConfig);
 		const typingRender = new TypingRender(
 			text.getCharactersList(),
 			"[data-text]",
+			// {},
+			typingRenderConfig,
 		);
 		const pauseScreen = document.querySelector(".main-screen__pause");
 		const textarea = document.querySelector("[data-words-input]");

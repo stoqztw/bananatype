@@ -1,0 +1,14 @@
+.transparent-space {
+	position: relative;
+	margin: 0 6px;
+
+	&::before {
+		content: "\00B7";
+		position: absolute;
+		top: 0;
+		left: 0;
+		height: 100%;
+		transform: translateY(-10%);
+		opacity: 40%;
+	}
+}
