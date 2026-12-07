@@ -2,11 +2,11 @@
 
 import { AppError } from "./errors/app-error";
 import { Notification } from "./notification/notification";
-import { listOfText } from "./typing-trainer/list-of-texts";
+// import { listOfText } from "./typing-trainer/list-of-texts";
 import { TypingEngine } from "./typing-trainer/typing-engine";
 import { TypingRender } from "./typing-trainer/typing-render";
 import { hide } from "./utils/hide";
-import { isActive } from "./utils/is-active";
+// import { isActive } from "./utils/is-active";
 import { show } from "./utils/show";
 
 window.addEventListener("DOMContentLoaded", () => {

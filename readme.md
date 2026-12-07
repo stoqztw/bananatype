@@ -2,7 +2,7 @@
 
 <!-- # 🍌 bananatype -->
 
-<img src="./public/logo-for-readme.png" width="250px" id="bananatype">
+<img src="./public/logo-for-readme.png" width="180px" id="bananatype">
 
 ### GitHub Readme Bananatype
 
