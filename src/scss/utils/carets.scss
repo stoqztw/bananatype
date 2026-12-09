@@ -1,19 +1,17 @@
 @use "../base/variables.scss" as *;
 @use "../animations/blink.scss" as *;
+@use "../base/mixins.scss" as *;
 
 .insert-caret {
 	position: relative;
 
 	&::after {
-		content: "";
-		position: absolute;
+		@include caret;
 		top: 0;
-		right: 0;
+		left: -6px;
 		// transform: translateY(10%);
-		display: block;
 		width: 4px;
 		height: 100%;
-		background-color: $caret-color;
 		animation: blink $duration-caret-animation infinite;
 	}
 }
@@ -22,15 +20,26 @@
 	position: relative;
 
 	&::after {
-		content: "";
-		position: absolute;
+		@include caret;
 		top: 0;
 		left: 0;
 		width: 90%;
 		height: 100%;
-		background-color: $caret-color;
 		z-index: -1;
 		// mix-blend-mode: difference;
 		animation: blink $duration-caret-animation steps(1, end) infinite;
+	}
+}
+
+.under-caret {
+	position: relative;
+
+	&::after {
+		@include caret;
+		bottom: 2px;
+		left: 0;
+		width: 100%;
+		height: 3px;
+		animation: from-left $duration-caret-animation;
 	}
 }

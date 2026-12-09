@@ -31,8 +31,21 @@ export class TypingRender {
 	}
 
 	setCaret(index) {
+		if (index !== 0) {
+			this.characterElementsList[index - 1].classList.remove(
+				this.caretClassName,
+			);
+		}
+
 		this.characterElementsList[index].classList.add(this.caretClassName);
 	}
 
-	setCorrect() {}
+	setCorrect(index) {
+		this.characterElementsList[index].classList.remove("wrong");
+		this.characterElementsList[index].classList.add("correct");
+	}
+
+	setWrong(index) {
+		this.characterElementsList[index].classList.add("wrong");
+	}
 }

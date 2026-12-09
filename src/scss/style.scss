@@ -11,9 +11,11 @@
 @use "./components/notification.scss";
 
 // utils
-@use "./utils/caret.scss";
+@use "./utils/carets.scss";
 @use "./utils/show.scss";
 @use "./utils/transparent-space.scss";
+@use "./utils/correct.scss";
+@use "./utils/wrong.scss";
 
 // UI
 @use "./ui/buttons.scss";

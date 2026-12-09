@@ -37,8 +37,11 @@ window.addEventListener("DOMContentLoaded", () => {
 		textarea.addEventListener("input", (e) => {
 			const data = e.data;
 
+			// сделать чтобы если уже ввел не верно то символ будет красный а не сразу крч как в keybr
 			if (text.isCorrectCharacter(data)) {
 				typingRender.setCorrect(text.getIndex());
+				text.increaseIndex();
+				typingRender.setCaret(text.getIndex());
 			} else {
 				typingRender.setWrong(text.getIndex());
 			}

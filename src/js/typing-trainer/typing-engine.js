@@ -42,13 +42,7 @@ export class TypingEngine {
 			return;
 		}
 
-		if (this.index >= this.text.length) {
-			this.index = 0;
-		}
-
 		if (character === this.characterList[this.index]) {
-			this.index++;
-
 			return true;
 		}
 
@@ -56,6 +50,15 @@ export class TypingEngine {
 	}
 
 	getIndex() {
-		return `${this.index}, ${this.text.length}`;
+		return this.index;
+	}
+
+	increaseIndex() {
+		if (this.index >= this.text.length) {
+			this.index = 0;
+			return;
+		}
+
+		this.index++;
 	}
 }
