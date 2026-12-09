@@ -33,24 +33,14 @@ window.addEventListener("DOMContentLoaded", () => {
 		// render text
 		typingRender.render();
 
-		// for character check
-		// window.addEventListener("keydown", (e) => {
-		// 	if (!isActive("[data-words-input]")) {
-		// 		return;
-		// 	}
-		// 	const key = e.key;
-		//
-		// 	if (text.isCorrectCharacter(key)) {
-		// 		console.log(key);
-		// 	}
-		// });
-
 		// new method for checking input text with help a text
 		textarea.addEventListener("input", (e) => {
 			const data = e.data;
 
 			if (text.isCorrectCharacter(data)) {
-				alert("is correct");
+				typingRender.setCorrect(text.getIndex());
+			} else {
+				typingRender.setWrong(text.getIndex());
 			}
 		});
 

@@ -25,8 +25,9 @@ export class TypingRender {
 			this.characterElementsList.push(characterElement);
 
 			this.container.append(characterElement);
-			this.setCaret(0);
 		});
+
+		this.setCaret(0);
 	}
 
 	setCaret(index) {
