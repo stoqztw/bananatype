@@ -54,7 +54,7 @@ export class TypingEngine {
 	}
 
 	increaseIndex() {
-		if (this.index >= this.text.length) {
+		if (this.index >= this.text.length - 1) {
 			this.index = 0;
 			return;
 		}

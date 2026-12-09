@@ -41,6 +41,7 @@ window.addEventListener("DOMContentLoaded", () => {
 			if (text.isCorrectCharacter(data)) {
 				typingRender.setCorrect(text.getIndex());
 				text.increaseIndex();
+				console.log(text.getIndex());
 				typingRender.setCaret(text.getIndex());
 			} else {
 				typingRender.setWrong(text.getIndex());

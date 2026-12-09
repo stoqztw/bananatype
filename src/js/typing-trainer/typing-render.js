@@ -35,6 +35,10 @@ export class TypingRender {
 			this.characterElementsList[index - 1].classList.remove(
 				this.caretClassName,
 			);
+		} else {
+			this.characterElementsList[
+				this.characterElementsList.length - 1
+			].classList.remove(this.caretClassName);
 		}
 
 		this.characterElementsList[index].classList.add(this.caretClassName);
