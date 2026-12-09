@@ -1,6 +1,7 @@
+@use "../base/mixins.scss" as *;
 @use "../base/variables.scss" as *;
 @use "../animations/blink.scss" as *;
-@use "../base/mixins.scss" as *;
+@use "../animations/from-left.scss" as *;
 
 .insert-caret {
 	position: relative;
