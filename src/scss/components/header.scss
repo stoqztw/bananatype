@@ -35,7 +35,8 @@
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
-		gap: 8px;
+		gap: 16px;
+		list-style: none;
 	}
 
 	&__btn {
@@ -44,5 +45,6 @@
 		background-color: transparent;
 		color: $primary;
 		cursor: pointer;
+		font-weight: 300;
 	}
 }
