@@ -11,8 +11,10 @@ $primary: #5a4000;
 $secondary: #fe9c0d;
 $text: black;
 $caret-color: #fe9c0d;
-$correct-color: green;
-$wrong-color: red;
+// $correct-color: green;
+$correct-color: #5a400045;
+// $wrong-color: red;
+$wrong-color: #fe5c0d;
 
 // for animations
 $duration-caret-animation: 1.2s;
