@@ -4,7 +4,10 @@ import { removeCharacters } from "../utils/remove-characters";
 import { sliceToMaxWords } from "../utils/slice-to-max-words";
 
 export class TypingEngine {
-	constructor(text, { usedPunctuationMarks = true, maxWordsSize = 30 }) {
+	constructor(
+		text,
+		{ usePunctuationMarks: usePunctuationMarks = true, maxWordsSize = 30 },
+	) {
 		if (!isString(text)) {
 			const appError = new AppError(
 				"Failed to load text for test. Check your internet connection and refresh the page.",
@@ -14,10 +17,10 @@ export class TypingEngine {
 			throw appError;
 		}
 
-		this.usedPunctuationMarks = usedPunctuationMarks;
+		this.usePunctuationMarks = usePunctuationMarks;
 		this.text = removeCharacters(
 			text,
-			this.usedPunctuationMarks,
+			this.usePunctuationMarks,
 		).toLowerCase();
 
 		if (this.text.split(" ").length > maxWordsSize) {
