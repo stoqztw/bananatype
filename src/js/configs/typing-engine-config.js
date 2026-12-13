@@ -1,5 +1,5 @@
 export const typingEngineConfig = {
-	usePunctuationMarks: true,
-	maxWordsSize: 25,
+	usePunctuationMarks: false,
+	maxWordsSize: 20,
 	isForgivenErrors: true,
 };
