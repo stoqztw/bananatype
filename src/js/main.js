@@ -1,14 +1,13 @@
 "use strict";
 
-import { AppError } from "./errors/app-error";
-import { Notification } from "./notification/notification";
-// import { listOfText } from "./typing-trainer/list-of-texts";
-import { TypingEngine } from "./typing-trainer/typing-engine";
-import { TypingRender } from "./typing-trainer/typing-render";
+import AppError from "./errors/app-error";
+import Notification from "./notification/notification";
+import TypingEngine from "./typing-trainer/typing-engine";
+import TypingRender from "./typing-trainer/typing-render";
 import { typingEngineConfig } from "./configs/typing-engine-config";
-import { hide } from "./utils/hide";
-// import { isActive } from "./utils/is-active";
-import { show } from "./utils/show";
+import hide from "./utils/hide";
+import isActive from "./utils/is-active";
+import show from "./utils/show";
 import { typingRenderConfig } from "./configs/typing-render-config";
 
 window.addEventListener("DOMContentLoaded", () => {
@@ -62,11 +61,11 @@ window.addEventListener("DOMContentLoaded", () => {
 			});
 		});
 
-		// window.addEventListener("keydown", (e) => {
-		// 	if (!isActive("[data-words-input]")) {
-		// 		wordsInput.focus();
-		// 	}
-		// });
+		window.addEventListener("keydown", (e) => {
+			if (!isActive("[data-words-input]")) {
+				textarea.focus();
+			}
+		});
 
 		// for testing errors
 		// let indexForErrorTest = 0;
