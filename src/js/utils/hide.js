@@ -1,3 +1,3 @@
-export function hide(element, showClassName) {
+export default function hide(element, showClassName) {
 	element.classList.remove(showClassName);
 }

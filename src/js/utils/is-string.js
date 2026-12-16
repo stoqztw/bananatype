@@ -1,7 +1,7 @@
-export function isString(str) {
-  if (typeof str !== "string") {
-    return false;
-  }
+export default function isString(str) {
+	if (typeof str !== "string") {
+		return false;
+	}
 
-  return true;
+	return true;
 }

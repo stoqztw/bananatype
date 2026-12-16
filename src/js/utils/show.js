@@ -1,3 +1,3 @@
-export function show(element, showClassName) {
+export default function show(element, showClassName) {
 	element.classList.add(`${showClassName}`);
 }
