@@ -1,4 +1,4 @@
-export class Notification {
+export default class Notification {
 	constructor(notificationClassName = "notification", notificationContainer) {
 		this.notificationClassName = notificationClassName;
 		this.notificationElement = document.createElement("div");
