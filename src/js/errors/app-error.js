@@ -1,6 +1,6 @@
 import { isString } from "../utils/is-string";
 
-export class AppError extends Error {
+export default class AppError extends Error {
 	constructor(userMessage, devMessage) {
 		if (!isString(userMessage) || !isString(devMessage)) {
 			throw new Error("One of the arguments is not string");
