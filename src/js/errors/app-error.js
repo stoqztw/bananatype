@@ -1,4 +1,4 @@
-import { isString } from "../utils/is-string";
+import isString from "../utils/is-string";
 
 export default class AppError extends Error {
 	constructor(userMessage, devMessage) {
