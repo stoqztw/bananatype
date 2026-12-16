@@ -1,4 +1,4 @@
-export class TypingRender {
+export default class TypingRender {
 	constructor(
 		characterList,
 		container,
