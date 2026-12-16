@@ -1,9 +1,9 @@
-import { AppError } from "../errors/app-error";
-import { isString } from "../utils/is-string";
-import { removeCharacters } from "../utils/remove-characters";
-import { sliceToMaxWords } from "../utils/slice-to-max-words";
+import AppError from "../errors/app-error";
+import isString from "../utils/is-string";
+import removeCharacters from "../utils/remove-characters";
+import sliceToMaxWords from "../utils/slice-to-max-words";
 
-export class TypingEngine {
+export default class TypingEngine {
 	constructor(text, { usePunctuationMarks = true, maxWordsSize = 30 }) {
 		if (!isString(text)) {
 			const appError = new AppError(
